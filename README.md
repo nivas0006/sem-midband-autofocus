@@ -440,7 +440,7 @@ python -m pdafas.run_eval --data /tmp/synth --repo ../ --folds-file /tmp/synth/f
 | `tests/make_synthetic.py` | small synthetic dataset for the smoke test |
 | `train_fair_rl.sh`, `run_all.sh` | the two reproduction scripts |
 | `ppo_retrained/` | the retrained PPO agents (ONNX) and their exhaustive evaluation files |
-| `submission/` | two-page summary, video script and form text |
+| `submission/` | two-page summary and the script that builds its PDF |
 
 ## Credits
 

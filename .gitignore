@@ -12,3 +12,5 @@ results*/*.png
 results*/.done_*
 submission/summary.html
 results_fold0/
+submission/video_script.md
+submission/form.md
