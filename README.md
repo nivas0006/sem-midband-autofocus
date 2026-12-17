@@ -369,7 +369,7 @@ new specimens; the held-out tables above are the estimate for those.
 ```bash
 git clone https://github.com/zzy-kevin/SEM-FASTGym && cd SEM-FASTGym
 pip install -e ".[dev]" && python scripts/download_dataset.py
-git clone https://github.com/nivas0006/sem-afas-pd && cd sem-afas-pd
+git clone https://github.com/nivas0006/sem-midband-autofocus && cd sem-midband-autofocus
 EXHAUSTIVE=1 bash run_all.sh          # 64-start runs (20 to 30 min), every-start runs (1 to 1.5 hours), tables, figures
 ```
 

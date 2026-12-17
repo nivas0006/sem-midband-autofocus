@@ -43,4 +43,4 @@ Per volume my controller is close to all or nothing: 100% on 20 volumes, 25% or 
 - I found the mid-frequency result by looking at all 40 volumes, and I settled the design of the jump on fold 0. Folds 1 to 4 were not used for any choice. There (64 starts per volume) I get 76.4% and the seed-0 PPO gets 79.2%.
 - A complete rerun from the raw images on the same laptop reproduced all 27 of 27 episode files byte for byte. I have not tried another machine.
 
-<p class="foot">Code and every run: https://github.com/nivas0006/sem-afas-pd. Everything ran on a laptop CPU. Dataset, simulator and PPO agent: SEM-FASTGym V1.0 (Zhang et al., 2026), CC BY 4.0, DOI 10.5281/zenodo.25042491.</p>
+<p class="foot">Code and every run: https://github.com/nivas0006/sem-midband-autofocus. Everything ran on a laptop CPU. Dataset, simulator and PPO agent: SEM-FASTGym V1.0 (Zhang et al., 2026), CC BY 4.0, DOI 10.5281/zenodo.25042491.</p>
